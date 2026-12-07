@@ -98,11 +98,6 @@ Volumes de estudo: o poema lido de corrida e depois aberto raiz a raiz em cinco 
 
 - *The Interior Castle* (espanhol e inglês face a face), ISBN 979-8-142-63722-2 · *Castelo Interior* (espanhol e português face a face), ISBN 979-8-146-81452-0; novas traduções, Candi Press, 2026
 
-### Em preparação
-
-- *O Novo Testamento*, lido do grego a partir da raiz, em quatro volumes; tradução de Claude (Anthropic), direção e edição de Plínio Bezerra dos Santos Filho, Ph.D.
-- *Seeing for Geologists*, um livro-curso para aprender a ver e a desenhar a terra · *Teach a Child to See*, desenho e visão para crianças pequenas
-
 ### Livros e traduções anteriores
 
 - Tradução para o português dos telegramas desclassificados do embaixador norte-americano Lincoln Gordon sobre o golpe de 1964, Editora Massangana / Fundação Joaquim Nabuco, Recife, 2005

@@ -98,11 +98,6 @@ Scholar volumes with the poem read continuously, then opened root-first in five 
 
 - *The Interior Castle* (Spanish facing English), ISBN 979-8-142-63722-2 · *Castelo Interior* (Spanish facing Portuguese), ISBN 979-8-146-81452-0; new translations, Candi Press, 2026
 
-### In preparation
-
-- *The New Testament*, read from the Greek, root first, in four volumes; translated by Claude (Anthropic), directed and edited by Plínio Bezerra dos Santos Filho, Ph.D.
-- *Seeing for Geologists*, a course-book for learning to see and to draw the earth · *Teach a Child to See*, drawing and seeing for young children
-
 ### Earlier books and translations
 
 - Translation into Portuguese of the declassified cables of U.S. Ambassador Lincoln Gordon on the 1964 coup in Brazil, Editora Massangana / Fundação Joaquim Nabuco, Recife, 2005
