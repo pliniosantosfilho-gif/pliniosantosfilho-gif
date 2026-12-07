@@ -8,7 +8,8 @@ Vita: [English](vita/VITA_EN.md) ([PDF](vita/Plinio_Bezerra_dos_Santos_Filho_PhD
 
 ### Read
 
-[The Candi Press catalogue](https://github.com/pliniosantosfilho-gif/catalogue): every book by its cover, with the links where it is sold.
+[The Candi Press catalogue](https://github.com/pliniosantosfilho-gif/catalogue): every book by its cover, with the links where it is sold.\
+[Candi Press](https://github.com/pliniosantosfilho-gif/candi-press): the house, and how it works.
 
 ### Study
 
@@ -21,9 +22,8 @@ Vita: [English](vita/VITA_EN.md) ([PDF](vita/Plinio_Bezerra_dos_Santos_Filho_PhD
 
 ### Learn
 
-Free drawing courses: [Draw With Me](https://pliniosantosfilho.com/candi-press-academy/draw-with-me/), four short lessons, and [The Act of Drawing](https://pliniosantosfilho.com/candi-press-academy/index-en.html), ten lessons.\
-Clara & Guido, a music app, is in preparation.
+Free drawing courses: [Draw With Me](https://pliniosantosfilho.com/candi-press-academy/draw-with-me/), four short lessons, and [The Act of Drawing](https://pliniosantosfilho.com/candi-press-academy/index-en.html), ten lessons.
 
 ### Em português
 
-Físico, artista, professor de desenho e editor da Candi Press, no Recife. Aqui estão [o currículo](vita/VITA_PT.md), [os livros](https://pliniosantosfilho.com/start_page/candi-press-pt.html), [o manuscrito em geʽez](https://pliniosantosfilho.com/start_page/manuscript-pt.html), dois artigos sobre [construção com terra](https://github.com/pliniosantosfilho-gif/sustainable-building), em inglês e livres para baixar, e os cursos gratuitos [Venha Desenhar Comigo: Um Começo](https://pliniosantosfilho.com/candi-press-academy/venha-desenhar-comeco/) e [Venha Desenhar Comigo!](https://pliniosantosfilho.com/candi-press-academy/).
+Físico, artista, professor de desenho e editor da Candi Press, no Recife. Aqui estão [o currículo](vita/VITA_PT.md), [os livros](https://github.com/pliniosantosfilho-gif/catalogue/blob/main/CATALOGO_PT.md), [o manuscrito em geʽez](https://pliniosantosfilho.com/start_page/manuscript-pt.html), dois artigos sobre [construção com terra](https://github.com/pliniosantosfilho-gif/sustainable-building), em inglês e livres para baixar, e os cursos gratuitos [Venha Desenhar Comigo: Um Começo](https://pliniosantosfilho.com/candi-press-academy/venha-desenhar-comeco/) e [Venha Desenhar Comigo!](https://pliniosantosfilho.com/candi-press-academy/).
