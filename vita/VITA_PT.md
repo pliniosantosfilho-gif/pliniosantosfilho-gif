@@ -1,6 +1,6 @@
 # Plínio Bezerra dos Santos Filho, Ph.D.
 
-Currículo · atualizado em outubro de 2026
+Currículo · atualizado em dezembro de 2026
 
 *Físico · Artista e Professor de Desenho · Editor de Livros e de Manuscritos · Cientista da Conservação*
 
@@ -8,7 +8,7 @@ Recife, Pernambuco, Brasil · [www.pliniosantosfilho.com](https://www.pliniosant
 
 [Baixar este currículo em PDF](Plinio_Bezerra_dos_Santos_Filho_PhD_Vita_PT.pdf) · [In English](VITA_EN.md) · [Voltar ao perfil](../README.md)
 
-Físico por formação e estudioso da Palavra escrita por vocação. Doutor (Ph.D.) em Física pela Washington University in St. Louis, com pós-doutorado na Harvard University e na North Carolina State University, onde foi eleito Professor do Ano e criou a disciplina *The Science of Art* (A Ciência da Arte). Ao longo de quatro décadas uniu as ciências e as artes: como gravador e artista do livro; como físico de ressonância magnética na medicina; como fundador e diretor da agência de conservação AERPA, à frente de projetos da UNESCO e do patrimônio cultural brasileiro; como editor da primeira tradução direta do ge‘ez para o inglês do *Testamentum Domini* (manuscrito EMML 2358); e hoje como editor da Candi Press, tradutor de Homero a partir do grego e professor de desenho na Candi Press Academy. Seu desejo é simples: que todos possam ler o que descobrimos.
+Físico por formação e estudioso da Palavra escrita por vocação. Doutor (Ph.D.) em Física pela Washington University in St. Louis, com pós-doutorado na Harvard University e na North Carolina State University, onde foi eleito Professor do Ano e criou a disciplina *The Science of Art* (A Ciência da Arte). Ao longo de quatro décadas uniu as ciências e as artes: como gravador e artista do livro; como físico de ressonância magnética na medicina; como fundador e diretor da agência de conservação AERPA, à frente de projetos da UNESCO e do patrimônio cultural brasileiro; como editor da primeira tradução direta do ge‘ez para o inglês do *Testamentum Domini* (manuscrito EMML 2358); e hoje como editor da Candi Press, onde dirige edições de Homero e Virgílio lidas raiz a raiz e novas traduções dos clássicos, e como professor de desenho na Candi Press Academy. Seu desejo é simples: que todos possam ler o que descobrimos.
 
 ## Formação acadêmica
 
@@ -58,22 +58,31 @@ Físico por formação e estudioso da Palavra escrita por vocação. Doutor (Ph.
 
 ### Coleção Testamentum Domini, a primeira tradução direta para o inglês do manuscrito ge‘ez EMML 2358 (2026)
 
-- *The Forty Days* (2ª ed., inglês), ISBN 979-8-253-26369-3 · *Os Quarenta Dias* (2ª ed., português)
+- *The Forty Days* (2ª ed., inglês), ISBN 979-8-253-26369-3 · *Os Quarenta Dias* (2ª ed., português), ISBN 979-8-254-16418-0 · *Los cuarenta días* (espanhol), ISBN 979-8-149-11193-0 · edição japonesa, ISBN 979-8-149-10172-6
 - Volume I, *The Word* (inglês), ISBN 979-8-255-14120-3 · *O Verbo* (português), ISBN 979-8-184-88848-4
 - Volume II, *The Train* (inglês), ISBN 979-8-199-53846-6 · *O Trem* (português), ISBN 979-8-185-22603-2
-- Volume II-A, *The Apparatus*, edição crítica, fólios 2–46, ISBN 979-8-199-54814-4 · edição em português
-- Volume II-B, *The Apparatus*, edição crítica, fólios 47–93, ISBN 979-8-199-73738-8 · edição em português
-- Volume II-C, *The Apparatus*, edição crítica, fólios 94–154, ISBN 979-8-199-76062-1 · edição em português
+- Volume II-A, *The Apparatus*, edição crítica, fólios 2–46, ISBN 979-8-199-54814-4 · *Edição Crítica, Parte A* (português), ISBN 979-8-185-57153-8
+- Volume II-B, *The Apparatus*, edição crítica, fólios 47–93, ISBN 979-8-199-73738-8 · *Edição Crítica, Parte B* (português), ISBN 979-8-185-57252-8
+- Volume II-C, *The Apparatus*, edição crítica, fólios 94–154, ISBN 979-8-199-76062-1 · *Edição Crítica, Parte C* (português), ISBN 979-8-185-57358-7
 - Volume III, *Claude and I* (inglês), ISBN 979-8-180-24408-6 · *Claude e Eu* (português), ISBN 979-8-184-49036-6
 - *Mother of the Living One* (inglês), ISBN 979-8-185-18864-4 · *Mãe do Vivente* (português), ISBN 979-8-185-20743-7
-- *The Holy Family* (inglês), ISBN 979-8-189-63782-7 · *A Sagrada Família* (português)
+- *The Holy Family* (inglês), ISBN 979-8-189-63782-7 · *A Sagrada Família* (português), ISBN 979-8-194-60460-9
+- *The Resurrection: From All Documental Sources in Existence* (inglês), ISBN 979-8-142-63761-1 · *A Ressurreição* (português), ISBN 979-8-146-83364-4
+
+### Teatro
+
 - *The Godsons: A Mystery Play* (inglês), ISBN 979-8-184-02977-1 · *Os Afilhados: Um Auto* (português), ISBN 979-8-184-08608-8
 
-### Livros Gregos e Romanos, traduções do grego antigo feitas raiz a raiz, Candi Press (2026)
+### Livros Gregos e Romanos (Radix Polyglot): Homero e Virgílio lidos raiz a raiz, do grego e do latim antigos, Candi Press (2026)
 
-- *The Odyssey*, Vol. I, Cantos I–XII, ISBN 979-8-171-19471-0 · Vol. II, Cantos XIII–XXIV, ISBN 979-8-171-19639-4 (volumes de estudo com escólios)
-- *The Odyssey: The Complete Poem* (edição de bolso para leitura), ISBN 979-8-171-38902-4
+- *The Odyssey*, Vol. I, Cantos I–XII, ISBN 979-8-171-19471-0 · Vol. II, Cantos XIII–XXIV, ISBN 979-8-171-19639-4 · *The Odyssey: The Complete Poem* (edição de bolso), ISBN 979-8-171-38902-4
 - *A Odisseia*, Vol. I, Cantos I–XII, ISBN 979-8-171-19813-8 · Vol. II, Cantos XIII–XXIV, ISBN 979-8-171-19934-0 · *A Odisseia: o poema completo* (bolso), ISBN 979-8-171-39065-5
+- *The Iliad*, Vol. I, Cantos I–XII, ISBN 979-8-161-44518-1 · Vol. II, Cantos XIII–XXIV, ISBN 979-8-161-87956-6 · edição de bolso, ISBN 979-8-163-20336-9
+- *A Ilíada*, Vol. I, Cantos I–XII, ISBN 979-8-162-99798-6 · Vol. II, Cantos XIII–XXIV, ISBN 979-8-163-20240-9 · bolso, ISBN 979-8-166-76256-6
+- *The Aeneid*, Vol. I, Livros I–VI, ISBN 979-8-165-62284-7 · Vol. II, Livros VII–XII, ISBN 979-8-165-62373-8 · edição de bolso, ISBN 979-8-166-75905-4
+- *A Eneida*, Vol. I, Livros I–VI, ISBN 979-8-140-85780-6 · Vol. II, Livros VII–XII, ISBN 979-8-140-85871-1 · edição de bolso, ISBN 979-8-144-64687-1
+
+Volumes de estudo: o poema lido de corrida e depois aberto raiz a raiz em cinco zonas, com escólios. A Ilíada e a Eneida: tradução de Claude (Anthropic); direção, edição e aparato de Plínio Bezerra dos Santos Filho, Ph.D.
 
 ### Educação
 
@@ -83,19 +92,23 @@ Físico por formação e estudioso da Palavra escrita por vocação. Doutor (Ph.
 
 - Marilda Vasconcelos de Oliveira, *Historinhas sem Verbos* (vol. 1), 2026, ISBN 979-8-190-20039-3
 - Zé da Flauta (José Vasconcelos de Oliveira), *Amnésias: O Livro do Esquecimento* (vol. 2), 2026, ISBN 979-8-194-81325-4
+- Zé da Flauta, *Amnesias: The Book of Forgetting* (edição em inglês), 2026, ISBN 979-8-161-36853-4
 
-### No prelo
+### Santa Teresa de Ávila
 
-- *The Iliad* (inglês), nova tradução do grego antigo, raiz a raiz, em dois volumes de estudo (Cantos I–XII e XIII–XXIV), Candi Press; *A Ilíada* (português) a seguir
-- *Criança Estuda o Mundo Inteiro: Coleção do 1º Ano*, livros do aluno e volumes do professor para o 1º ano do Ensino Fundamental
+- *The Interior Castle* (espanhol e inglês face a face), ISBN 979-8-142-63722-2 · *Castelo Interior* (espanhol e português face a face), ISBN 979-8-146-81452-0; novas traduções, Candi Press, 2026
 
-### Livros anteriores, AERPA Editora, Olinda
+### Em preparação
 
-- *Um Dia no Recife* (com F. Carneiro da Cunha), 2008, ISBN 978-85-60136-01-8
-- *Um Dia em Olinda* (com F. Carneiro da Cunha), 2008, ISBN 978-85-60136-02-5
-- *One Day in Recife* (com F. Carneiro da Cunha), 2012, ISBN 978-85-60136-03-2
-- *One Day in Olinda* (com F. Carneiro da Cunha), 2012, ISBN 978-85-60136-04-9
-- *Recife, Lugar de Memória* (com M. O. de Queiroz e S. Rocha), 2012, ISBN 978-85-60136-05-6
+- *O Novo Testamento*, lido do grego a partir da raiz, em quatro volumes; tradução de Claude (Anthropic), direção e edição de Plínio Bezerra dos Santos Filho, Ph.D.
+- *Seeing for Geologists*, um livro-curso para aprender a ver e a desenhar a terra · *Teach a Child to See*, desenho e visão para crianças pequenas
+
+### Livros e traduções anteriores
+
+- Tradução para o português dos telegramas desclassificados do embaixador norte-americano Lincoln Gordon sobre o golpe de 1964, Editora Massangana / Fundação Joaquim Nabuco, Recife, 2005
+- *Um Dia no Recife* e *Um Dia em Olinda* (com F. Carneiro da Cunha), AERPA Editora, Olinda, 2008, ISBN 978-85-60136-01-8 e 978-85-60136-02-5
+- *One Day in Recife* e *One Day in Olinda* (com F. Carneiro da Cunha), AERPA Editora, 2012, ISBN 978-85-60136-03-2 e 978-85-60136-04-9
+- *Recife, Lugar de Memória* (com M. O. de Queiroz e S. Rocha), AERPA Editora, 2012, ISBN 978-85-60136-05-6
 
 Todos os títulos da Candi Press estão à venda na Amazon (KDP) e, no Brasil, na Uiclap.
 
